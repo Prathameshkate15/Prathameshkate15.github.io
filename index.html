@@ -6,10 +6,9 @@
   <meta name="theme-color" content="#f5f3ee" />
   <meta
     name="description"
-    content="Portfolio of Prathamesh Kate, an AI & Data Science Engineer, published researcher (MJRET & IJACECT), and Oracle & IBM certified practitioner building machine learning, NLP, computer vision, and PostgreSQL applications."
+    content="Portfolio of Prathamesh Kate, an AI & Data Science Engineer, published researcher (MJRET & IJACECT), and Oracle & IBM certified practitioner building machine learning, DistilBERT NLP, computer vision, and PostgreSQL applications."
   />
 
-  <!-- Canonical & Open Graph Metadata -->
   <link rel="canonical" href="https://prathameshportfolio.me/" />
   <meta property="og:title" content="Prathamesh Kate | AI & Data Science Engineer" />
   <meta
@@ -28,7 +27,6 @@
   />
   <meta name="twitter:image" content="https://prathameshportfolio.me/portfolio_assets/og-card.png" />
 
-  <!-- Fixed PK Monogram SVG Favicon -->
   <link
     rel="icon"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2310243e'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='monospace' font-weight='700' font-size='48' fill='%23ff6b35'%3EPK%3C/text%3E%3C/svg%3E"
@@ -43,10 +41,9 @@
 
   <title>Prathamesh Kate | AI &amp; Data Science Engineer</title>
 
-  <!-- External Modular Stylesheet -->
-  <link rel="stylesheet" href="styles.css" />
+  <!-- Cache-busted External Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=3" />
 
-  <!-- Structured Data for Search Engines & Recruiter Discovery -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,9 +74,6 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
-  <!-- =====================================================================
-       HEADER & PRIMARY NAVIGATION
-       ===================================================================== -->
   <header class="site-header site-shell" id="top">
     <a class="brand" href="#top" aria-label="Prathamesh Kate home">
       <span class="brand-mark">PK</span>
@@ -111,11 +105,7 @@
           />
         </svg>
       </a>
-      <a
-        class="header-resume"
-        href="portfolio_assets/Prathamesh-Kate-Resume.pdf"
-        download
-      >
+      <a class="header-resume" href="portfolio_assets/Prathamesh-Kate-Resume.pdf" download>
         Resume <span aria-hidden="true">-&gt;</span>
       </a>
     </nav>
@@ -139,19 +129,12 @@
       <a href="#experience">Experience</a>
       <a href="#about">Role Fit</a>
       <a href="#contact">Contact</a>
-      <a href="https://github.com/Prathameshkate15" target="_blank" rel="noreferrer">
-        GitHub Profile
-      </a>
-      <a href="portfolio_assets/Prathamesh-Kate-Resume.pdf" download>
-        Download Resume PDF
-      </a>
+      <a href="https://github.com/Prathameshkate15" target="_blank" rel="noreferrer">GitHub Profile</a>
+      <a href="portfolio_assets/Prathamesh-Kate-Resume.pdf" download>Download Resume PDF</a>
     </nav>
   </header>
 
   <main id="main-content">
-    <!-- ===================================================================
-         HERO SECTION
-         =================================================================== -->
     <section class="hero site-shell" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
         <span class="eyebrow">AI / Data Science / Software Engineering</span>
@@ -180,15 +163,11 @@
             <span class="arrow" aria-hidden="true">-&gt;</span>
           </a>
 
-          <a class="button button-secondary" href="#research">
-            Published Papers (2)
+          <a class="button button-secondary" href="#hf-live-space">
+            Try Live HF Classifier
           </a>
 
-          <a
-            class="button button-secondary"
-            href="portfolio_assets/Prathamesh-Kate-Resume.pdf"
-            download
-          >
+          <a class="button button-secondary" href="portfolio_assets/Prathamesh-Kate-Resume.pdf" download>
             Download Resume
           </a>
         </div>
@@ -210,7 +189,7 @@
               <span></span>
               <span></span>
             </div>
-            <span>pipeline / applied-ai-v2</span>
+            <span>pipeline / applied-ai-v3</span>
           </div>
 
           <div class="stage-body">
@@ -229,7 +208,7 @@
               <div class="code-line">
                 <strong>02</strong>
                 <b>models</b>
-                <span>128D vision vectors &amp; HF transformers</span>
+                <span>128D vision vectors &amp; DistilBERT HF Space</span>
               </div>
               <div class="code-line">
                 <strong>03</strong>
@@ -248,14 +227,11 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         PROOF STRIP (RECRUITER AT-A-GLANCE METRICS)
-         =================================================================== -->
     <section class="proof-strip site-shell" aria-label="Portfolio highlights">
       <div class="proof-item reveal">
         <span class="proof-value">03</span>
         <span class="proof-label">End-to-End AI Systems</span>
-        <span class="proof-sub">Vision, Transformer NLP &amp; SQL Analytics</span>
+        <span class="proof-sub">Vision, DistilBERT NLP &amp; SQL Analytics</span>
       </div>
 
       <div class="proof-item reveal">
@@ -277,9 +253,6 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         SELECTED PROJECTS SECTION
-         =================================================================== -->
     <section class="section site-shell" id="projects" aria-labelledby="projects-title">
       <div class="section-header reveal">
         <div>
@@ -295,30 +268,17 @@
 
       <div class="filter-row reveal" aria-label="Project filters">
         <div class="filter-buttons">
-          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">
-            All (3)
-          </button>
-          <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">
-            AI
-          </button>
-          <button class="filter-button" type="button" data-filter="computer-vision" aria-pressed="false">
-            Computer Vision
-          </button>
-          <button class="filter-button" type="button" data-filter="nlp" aria-pressed="false">
-            NLP
-          </button>
-          <button class="filter-button" type="button" data-filter="data-science" aria-pressed="false">
-            Data Science
-          </button>
-          <button class="filter-button" type="button" data-filter="full-stack" aria-pressed="false">
-            Full Stack / SQL
-          </button>
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All (3)</button>
+          <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button class="filter-button" type="button" data-filter="computer-vision" aria-pressed="false">Computer Vision</button>
+          <button class="filter-button" type="button" data-filter="nlp" aria-pressed="false">NLP</button>
+          <button class="filter-button" type="button" data-filter="data-science" aria-pressed="false">Data Science</button>
+          <button class="filter-button" type="button" data-filter="full-stack" aria-pressed="false">Full Stack / SQL</button>
         </div>
         <span class="filter-count" id="filter-count" aria-live="polite">Showing 3 of 3 systems</span>
       </div>
 
       <div class="project-grid">
-        <!-- Project 01 -->
         <article class="project-card reveal" data-tags="ai computer-vision full-stack">
           <div class="project-art project-art-blue">
             <div class="project-number">
@@ -373,7 +333,6 @@
           </div>
         </article>
 
-        <!-- Project 02 -->
         <article class="project-card reveal" data-tags="ai nlp data-science">
           <div class="project-art project-art-orange">
             <div class="project-number">
@@ -383,21 +342,9 @@
 
             <div class="project-art-graphic" aria-hidden="true">
               <div class="text-flow">
-                <div class="text-flow-row">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-                <div class="text-flow-row">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-                <div class="text-flow-row">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
+                <div class="text-flow-row"><span></span><span></span><span></span></div>
+                <div class="text-flow-row"><span></span><span></span><span></span></div>
+                <div class="text-flow-row"><span></span><span></span><span></span></div>
               </div>
               <div class="text-flow-node"></div>
             </div>
@@ -442,7 +389,6 @@
           </div>
         </article>
 
-        <!-- Project 03 -->
         <article class="project-card reveal" data-tags="data-science full-stack">
           <div class="project-art project-art-green">
             <div class="project-number">
@@ -453,18 +399,10 @@
             <div class="project-art-graphic" aria-hidden="true">
               <div class="dashboard-graphic">
                 <div class="dashboard-bars">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
                 </div>
                 <div class="dashboard-axis">
-                  <span>Q1</span>
-                  <span>Q2</span>
-                  <span>Q3</span>
-                  <span>Q4</span>
+                  <span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span>
                 </div>
               </div>
             </div>
@@ -517,28 +455,13 @@
           </div>
 
           <div class="hf-embed-controls" role="group" aria-label="Embed display mode">
-            <button
-              class="hf-mode-btn"
-              type="button"
-              data-hf-mode="iframe"
-              aria-pressed="true"
-            >
+            <button class="hf-mode-btn" type="button" data-hf-mode="iframe" aria-pressed="true">
               Iframe Embed
             </button>
-            <button
-              class="hf-mode-btn"
-              type="button"
-              data-hf-mode="webcomponent"
-              aria-pressed="false"
-            >
+            <button class="hf-mode-btn" type="button" data-hf-mode="webcomponent" aria-pressed="false">
               Gradio Web Component
             </button>
-            <button
-              class="hf-mode-btn"
-              type="button"
-              id="hf-reload-btn"
-              title="Reload live Hugging Face Space"
-            >
+            <button class="hf-mode-btn" type="button" id="hf-reload-btn" title="Reload live Hugging Face Space">
               Reload App ↻
             </button>
           </div>
@@ -579,22 +502,18 @@
             </div>
           </div>
 
-          <!-- Mode 1: Responsive Iframe Embed (Default) -->
           <div class="hf-frame-container" id="hf-iframe-panel">
             <iframe
               id="hf-space-iframe"
               class="hf-iframe-el"
               src="https://prathameshkate15-food-or-not-food-classifier.hf.space"
               title="Food or Not Food Classifier — Hugging Face Space by Prathamesh Kate"
-              width="850"
-              height="450"
               loading="lazy"
-              allow="accelerometer; ambient-light-sensor; autoplay; battery; camera; clipboard-write; document-domain; encrypted-media; fullscreen; geolocation; gyroscope; layout-animations; legacy-image-formats; magnetometer; microphone; midi; oversized-images; payment; picture-in-picture; publickey-credentials-get; sync-xhr; usb; vr ; wake-lock; xr-spatial-tracking"
+              allow="accelerometer; ambient-light-sensor; autoplay; battery; camera; clipboard-write; document-domain; encrypted-media; fullscreen; geolocation; gyroscope; layout-animations; legacy-image-formats; magnetometer; microphone; midi; oversized-images; payment; picture-in-picture; publickey-credentials-get; sync-xhr; usb; vr; wake-lock; xr-spatial-tracking"
               sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-downloads"
             ></iframe>
           </div>
 
-          <!-- Mode 2: Gradio Web Component (<gradio-app>) -->
           <div class="hf-frame-container hf-webcomp-container" id="hf-webcomp-panel" hidden>
             <gradio-app src="https://prathameshkate15-food-or-not-food-classifier.hf.space"></gradio-app>
           </div>
@@ -632,9 +551,6 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         PEER-REVIEWED RESEARCH & PUBLICATIONS SECTION
-         =================================================================== -->
     <section class="section site-shell" id="research" aria-labelledby="research-title">
       <div class="research-layout">
         <div class="research-intro reveal">
@@ -654,7 +570,6 @@
         </div>
 
         <div class="research-list">
-          <!-- Paper 01: MJRET 4041 -->
           <article class="research-card reveal">
             <span class="research-index">01</span>
 
@@ -679,27 +594,13 @@
               </p>
 
               <div class="research-actions">
-                <a
-                  class="research-btn research-btn-primary"
-                  href="https://journals.mriindia.com/index.php/mjret/article/view/4041"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a class="research-btn research-btn-primary" href="https://journals.mriindia.com/index.php/mjret/article/view/4041" target="_blank" rel="noreferrer">
                   View Journal Paper ↗
                 </a>
-                <a
-                  class="research-btn research-btn-outline"
-                  href="https://doi.org/10.65521/mjret.v13i2S.4041"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a class="research-btn research-btn-outline" href="https://doi.org/10.65521/mjret.v13i2S.4041" target="_blank" rel="noreferrer">
                   DOI: 10.65521/mjret.v13i2S.4041
                 </a>
-                <button
-                  class="research-btn research-btn-outline"
-                  type="button"
-                  data-paper="mjret4041"
-                >
+                <button class="research-btn research-btn-outline" type="button" data-paper="mjret4041">
                   Abstract &amp; Citation +
                 </button>
                 <button
@@ -714,7 +615,6 @@
             </div>
           </article>
 
-          <!-- Paper 02: IJACECT 595 -->
           <article class="research-card reveal">
             <span class="research-index">02</span>
 
@@ -740,27 +640,13 @@
               </p>
 
               <div class="research-actions">
-                <a
-                  class="research-btn research-btn-primary"
-                  href="https://doi.org/10.65521/ijacect.v14i1.595"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a class="research-btn research-btn-primary" href="https://doi.org/10.65521/ijacect.v14i1.595" target="_blank" rel="noreferrer">
                   Open DOI Paper ↗
                 </a>
-                <a
-                  class="research-btn research-btn-outline"
-                  href="https://journals.mriindia.com/index.php/ijacect/article/view/595"
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a class="research-btn research-btn-outline" href="https://journals.mriindia.com/index.php/ijacect/article/view/595" target="_blank" rel="noreferrer">
                   Journal Page (IJACECT) ↗
                 </a>
-                <button
-                  class="research-btn research-btn-outline"
-                  type="button"
-                  data-paper="ijacect595"
-                >
+                <button class="research-btn research-btn-outline" type="button" data-paper="ijacect595">
                   Abstract &amp; Citation +
                 </button>
                 <button
@@ -778,14 +664,7 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         CERTIFICATIONS, ACHIEVEMENTS & EDUCATION SECTION
-         =================================================================== -->
-    <section
-      class="section credentials-section"
-      id="certifications"
-      aria-labelledby="certifications-title"
-    >
+    <section class="section credentials-section" id="certifications" aria-labelledby="certifications-title">
       <div class="site-shell">
         <div class="section-header reveal">
           <div>
@@ -800,7 +679,6 @@
         </div>
 
         <div class="credentials-grid">
-          <!-- Credential 1: Oracle -->
           <article class="credential-card reveal">
             <div>
               <div class="credential-top">
@@ -823,7 +701,6 @@
             </div>
           </article>
 
-          <!-- Credential 2: IBM -->
           <article class="credential-card reveal">
             <div>
               <div class="credential-top">
@@ -846,7 +723,6 @@
             </div>
           </article>
 
-          <!-- Credential 3: International Conference Presenter -->
           <article class="credential-card reveal">
             <div>
               <div class="credential-top">
@@ -869,7 +745,6 @@
             </div>
           </article>
 
-          <!-- Credential 4: B.E. AI & Data Science -->
           <article class="credential-card reveal">
             <div>
               <div class="credential-top">
@@ -896,9 +771,6 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         EXPERIENCE TIMELINE SECTION
-         =================================================================== -->
     <section class="section experience-section" id="experience" aria-labelledby="experience-title">
       <div class="site-shell">
         <div class="section-header reveal">
@@ -989,43 +861,29 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         CAPABILITIES & INTERACTIVE RECRUITER ROLE-FIT SECTION
-         =================================================================== -->
     <section class="section site-shell" id="about" aria-labelledby="about-title">
-      <!-- Interactive Recruiter Role-Fit Switcher -->
       <div class="recruiter-matcher reveal" aria-label="Recruiter role-fit quick selector">
         <div class="matcher-header">
           <span class="matcher-title">Hiring Manager Quick-Scan // Select Target Role</span>
           <div class="matcher-pills">
-            <button class="role-pill" type="button" data-role="all" aria-pressed="true">
-              Overview
-            </button>
-            <button class="role-pill" type="button" data-role="aiml" aria-pressed="false">
-              AI / ML Intern
-            </button>
-            <button class="role-pill" type="button" data-role="data" aria-pressed="false">
-              Data Science &amp; Analytics
-            </button>
-            <button class="role-pill" type="button" data-role="backend" aria-pressed="false">
-              Python / SQL Engineering
-            </button>
+            <button class="role-pill" type="button" data-role="all" aria-pressed="true">Overview</button>
+            <button class="role-pill" type="button" data-role="aiml" aria-pressed="false">AI / ML Intern</button>
+            <button class="role-pill" type="button" data-role="data" aria-pressed="false">Data Science &amp; Analytics</button>
+            <button class="role-pill" type="button" data-role="backend" aria-pressed="false">Python / SQL Engineering</button>
           </div>
         </div>
 
         <div class="matcher-output" aria-live="polite">
           <div class="matcher-summary">
-            <h3 id="matcher-role-title">
-              Full-Spectrum AI &amp; Data Science Undergraduate (Class of 2027)
-            </h3>
+            <h3 id="matcher-role-title">Full-Spectrum AI &amp; Data Science Undergraduate (Class of 2027)</h3>
             <p id="matcher-role-text">
-              Combines applied machine learning (Computer Vision &amp; Hugging Face NLP),
-              179K+ record PostgreSQL engineering, 2 peer-reviewed research
-              publications, and Oracle + IBM certifications.
+              Combines applied machine learning (Computer Vision &amp; DistilBERT NLP on
+              Hugging Face), 179K+ record PostgreSQL engineering, 2 peer-reviewed
+              research publications, and Oracle + IBM certifications.
             </p>
           </div>
           <ul class="matcher-evidence" id="matcher-role-evidence">
-            <li>✓ 3 End-to-End Systems (OpenCV, Hugging Face, PostgreSQL + Streamlit)</li>
+            <li>✓ 3 End-to-End Systems (OpenCV, DistilBERT HF Space, PostgreSQL + Streamlit)</li>
             <li>✓ 2 Published Journal Papers (MJRET 2026 Lead Author &amp; IJACECT 2025)</li>
             <li>✓ Oracle Cloud AI Foundations (2025) &amp; IBM Data Science Certified</li>
           </ul>
@@ -1076,7 +934,7 @@
 
           <article class="skill-cluster reveal" data-cluster="tools">
             <h3>Frameworks &amp; Tools</h3>
-            <p>Hugging Face Transformers, OpenCV, Streamlit, Git, GitHub, Linux / Windows</p>
+            <p>Hugging Face Transformers, Gradio, OpenCV, Streamlit, Git, GitHub, Linux</p>
           </article>
 
           <article class="skill-cluster reveal" data-cluster="db">
@@ -1092,9 +950,6 @@
       </div>
     </section>
 
-    <!-- ===================================================================
-         CONTACT SECTION
-         =================================================================== -->
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="site-shell">
         <div class="contact-content">
@@ -1135,56 +990,27 @@
 
           <div class="contact-links reveal">
             <a class="contact-link" href="mailto:prathameshkate15@gmail.com">
-              <span>
-                Email
-                <small>prathameshkate15@gmail.com</small>
-              </span>
+              <span>Email<small>prathameshkate15@gmail.com</small></span>
               <span aria-hidden="true">-&gt;</span>
             </a>
 
             <a class="contact-link" href="tel:+917709608413">
-              <span>
-                Phone
-                <small>+91 7709608413</small>
-              </span>
+              <span>Phone<small>+91 7709608413</small></span>
               <span aria-hidden="true">-&gt;</span>
             </a>
 
-            <a
-              class="contact-link"
-              href="https://github.com/Prathameshkate15"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>
-                GitHub
-                <small>github.com/Prathameshkate15</small>
-              </span>
+            <a class="contact-link" href="https://github.com/Prathameshkate15" target="_blank" rel="noreferrer">
+              <span>GitHub<small>github.com/Prathameshkate15</small></span>
               <span aria-hidden="true">-&gt;</span>
             </a>
 
-            <a
-              class="contact-link"
-              href="https://www.linkedin.com/in/prathamesh-kate-602917285/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>
-                LinkedIn
-                <small>in/prathamesh-kate-602917285</small>
-              </span>
+            <a class="contact-link" href="https://www.linkedin.com/in/prathamesh-kate-602917285/" target="_blank" rel="noreferrer">
+              <span>LinkedIn<small>in/prathamesh-kate-602917285</small></span>
               <span aria-hidden="true">-&gt;</span>
             </a>
 
-            <a
-              class="contact-link"
-              href="portfolio_assets/Prathamesh-Kate-Resume.pdf"
-              download
-            >
-              <span>
-                Resume PDF
-                <small>Download 1-page CV</small>
-              </span>
+            <a class="contact-link" href="portfolio_assets/Prathamesh-Kate-Resume.pdf" download>
+              <span>Resume PDF<small>Download 1-page CV</small></span>
               <span aria-hidden="true">-&gt;</span>
             </a>
           </div>
@@ -1193,9 +1019,6 @@
     </section>
   </main>
 
-  <!-- =====================================================================
-       FOOTER
-       ===================================================================== -->
   <footer class="site-footer site-shell">
     <div class="footer-left">
       <span class="footer-symbol" aria-hidden="true">+</span>
@@ -1205,49 +1028,37 @@
     <div class="footer-links">
       <a href="#top">Back to top</a>
       <a href="#projects">Projects</a>
+      <a href="#hf-live-space">Live HF Space</a>
       <a href="#research">Publications</a>
       <a href="#certifications">Credentials</a>
       <a href="#contact">Contact</a>
     </div>
   </footer>
 
-  <!-- =====================================================================
-       CASE STUDY & RESEARCH PAPER MODAL (<dialog>)
-       ===================================================================== -->
   <dialog class="case-study-dialog" id="case-study-dialog" aria-labelledby="dialog-title">
     <div class="dialog-header">
       <div>
         <span class="eyebrow" id="dialog-kicker">Project case study</span>
         <h2 id="dialog-title">Project title</h2>
       </div>
-      <button
-        class="dialog-close"
-        type="button"
-        aria-label="Close modal"
-        data-dialog-close
-      >
+      <button class="dialog-close" type="button" aria-label="Close modal" data-dialog-close>
         <span aria-hidden="true">&times;</span>
       </button>
     </div>
 
     <div class="dialog-body">
       <p class="dialog-summary" id="dialog-summary"></p>
-
       <div class="dialog-columns" id="dialog-blocks"></div>
-
       <div class="dialog-metrics" id="dialog-metrics"></div>
-
       <div class="dialog-tags" id="dialog-tags"></div>
 
       <div class="dialog-actions">
         <a class="button button-primary" id="dialog-source" href="https://github.com/Prathameshkate15" target="_blank" rel="noreferrer">
           View GitHub Repository -&gt;
         </a>
-
         <a class="button button-secondary" id="dialog-demo" href="https://ai-based-smart-attendance-system-two.vercel.app/" target="_blank" rel="noreferrer">
           Open Live Demo -&gt;
         </a>
-
         <a class="button button-secondary" id="dialog-paper" href="https://journals.mriindia.com/index.php/mjret/article/view/4041" target="_blank" rel="noreferrer" hidden>
           Read Published Paper -&gt;
         </a>
@@ -1255,10 +1066,9 @@
     </div>
   </dialog>
 
-  <!-- Non-blocking Toast Notification for Clipboard Actions -->
   <div class="toast-banner" id="toast-banner" role="status" aria-live="polite"></div>
 
-  <!-- External Modular Script -->
-  <script src="script.js" defer></script>
+  <!-- Cache-busted External Script -->
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>

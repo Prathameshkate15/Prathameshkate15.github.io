@@ -1,26 +1,7 @@
 /* ==========================================================================
-   PRATHAMESH KATE PORTFOLIO — SYSTEMATIC STYLESHEET (styles.css)
-   Sections:
-   01. Design Tokens & Custom Properties
-   02. Reset, Base & Background Grid
-   03. Layout Shell, Skip Link & Scroll Progress
-   04. Sticky Header, Navigation & Mobile Menu
-   05. Hero Section, Terminal Window & Floating Signal Card
-   06. Proof Strip & Recruiter Quick-Scan Bar
-   07. Section Headers & Shared Components
-   08. Selected Projects Grid, Filter Bar & CSS Art Graphics
-   09. Peer-Reviewed Research & Publications Section
-   10. Certifications, Achievements & Education Section
-   11. Experience Timeline Section
-   12. Capabilities & Interactive Recruiter Role-Fit Matcher
-   13. Contact Section, Copy-Email Toast & Footer
-   14. Case Study & Paper Abstract Modal (<dialog>)
-   15. Responsive Media Queries & Reduced Motion
+   PRATHAMESH KATE PORTFOLIO — SYSTEMATIC STYLESHEET (styles.css v3)
    ========================================================================== */
 
-/* --------------------------------------------------------------------------
-   01. Design Tokens & Custom Properties
-   -------------------------------------------------------------------------- */
 :root {
   --paper: #f5f3ee;
   --paper-deep: #eae7df;
@@ -47,9 +28,6 @@
   --mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* --------------------------------------------------------------------------
-   02. Reset, Base & Background Grid
-   -------------------------------------------------------------------------- */
 *,
 *::before,
 *::after {
@@ -117,9 +95,6 @@ svg {
   max-width: 100%;
 }
 
-/* --------------------------------------------------------------------------
-   03. Layout Shell, Skip Link & Scroll Progress
-   -------------------------------------------------------------------------- */
 .site-shell {
   width: min(100%, 1440px);
   margin: 0 auto;
@@ -154,9 +129,7 @@ svg {
   transition: width 80ms linear;
 }
 
-/* --------------------------------------------------------------------------
-   04. Sticky Header, Navigation & Mobile Menu
-   -------------------------------------------------------------------------- */
+/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -215,7 +188,6 @@ svg {
   gap: 24px;
 }
 
-/* Fixed specificity bug: exclude both .header-resume and .header-github */
 .site-nav > a:not(.header-resume):not(.header-github) {
   position: relative;
   color: var(--muted-dark);
@@ -327,9 +299,7 @@ svg {
   display: none;
 }
 
-/* --------------------------------------------------------------------------
-   05. Hero Section, Terminal Window & Floating Signal Card
-   -------------------------------------------------------------------------- */
+/* Hero Section */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -629,7 +599,6 @@ svg {
   font-size: 0.67rem;
 }
 
-/* Fixed 3-column layout so number, tag, and description align on a single row */
 .code-line {
   display: grid;
   grid-template-columns: 26px 64px 1fr;
@@ -733,9 +702,7 @@ svg {
   animation-delay: 1s;
 }
 
-/* --------------------------------------------------------------------------
-   06. Proof Strip & Recruiter Quick-Scan Bar
-   -------------------------------------------------------------------------- */
+/* Proof Strip */
 .proof-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -781,15 +748,12 @@ svg {
   font-size: 0.78rem;
 }
 
-/* --------------------------------------------------------------------------
-   07. Section Headers & Shared Components
-   -------------------------------------------------------------------------- */
+/* Sections & Headers */
 .section {
   padding: 120px 0;
   scroll-margin-top: 88px;
 }
 
-/* Aligned cleanly to the .site-shell grid (removed asymmetric 34px indent) */
 .section-header {
   display: flex;
   align-items: flex-end;
@@ -816,9 +780,7 @@ svg {
   line-height: 1.65;
 }
 
-/* --------------------------------------------------------------------------
-   08. Selected Projects Grid, Filter Bar & CSS Art Graphics
-   -------------------------------------------------------------------------- */
+/* Projects Grid & Filter Bar */
 .filter-row {
   display: flex;
   flex-wrap: wrap;
@@ -961,7 +923,6 @@ svg {
   color: #ff9b76;
 }
 
-/* Fixed corrupted rule from original line 34 */
 .project-art h3 {
   position: absolute;
   right: 22px;
@@ -976,7 +937,6 @@ svg {
   line-height: 1.02;
 }
 
-/* Fixed .project-art-graphic container positioning */
 .project-art-graphic {
   position: absolute;
   top: 48px;
@@ -1059,44 +1019,15 @@ svg {
   background: rgba(255, 255, 255, 0.72);
 }
 
-.text-flow-row span:nth-child(1) {
-  width: 25%;
-  background: var(--orange);
-}
-
-.text-flow-row span:nth-child(2) {
-  width: 42%;
-  background: rgba(255, 255, 255, 0.58);
-}
-
-.text-flow-row span:nth-child(3) {
-  width: 19%;
-  background: #83b0ff;
-}
-
-.text-flow-row:nth-child(2) span:nth-child(1) {
-  width: 38%;
-}
-
-.text-flow-row:nth-child(2) span:nth-child(2) {
-  width: 22%;
-}
-
-.text-flow-row:nth-child(2) span:nth-child(3) {
-  width: 32%;
-}
-
-.text-flow-row:nth-child(3) span:nth-child(1) {
-  width: 18%;
-}
-
-.text-flow-row:nth-child(3) span:nth-child(2) {
-  width: 51%;
-}
-
-.text-flow-row:nth-child(3) span:nth-child(3) {
-  width: 26%;
-}
+.text-flow-row span:nth-child(1) { width: 25%; background: var(--orange); }
+.text-flow-row span:nth-child(2) { width: 42%; background: rgba(255, 255, 255, 0.58); }
+.text-flow-row span:nth-child(3) { width: 19%; background: #83b0ff; }
+.text-flow-row:nth-child(2) span:nth-child(1) { width: 38%; }
+.text-flow-row:nth-child(2) span:nth-child(2) { width: 22%; }
+.text-flow-row:nth-child(2) span:nth-child(3) { width: 32%; }
+.text-flow-row:nth-child(3) span:nth-child(1) { width: 18%; }
+.text-flow-row:nth-child(3) span:nth-child(2) { width: 51%; }
+.text-flow-row:nth-child(3) span:nth-child(3) { width: 26%; }
 
 .text-flow-node {
   position: absolute;
@@ -1133,7 +1064,6 @@ svg {
   transform-origin: left;
 }
 
-/* Positioned cleanly inside .project-art-graphic without colliding with h3 */
 .dashboard-graphic {
   position: absolute;
   top: 2px;
@@ -1301,10 +1231,9 @@ svg {
   transform: rotate(45deg);
 }
 
-
-/* --------------------------------------------------------------------------
+/* ==========================================================================
    08b. Hugging Face Space Live Interactive Embed Showcase
-   -------------------------------------------------------------------------- */
+   ========================================================================== */
 .hf-embed-showcase {
   margin-top: 36px;
   background: var(--navy);
@@ -1322,7 +1251,7 @@ svg {
   justify-content: space-between;
   gap: 16px;
   padding: 20px 28px;
-  background: rgba(0, 0, 0, 0.22);
+  background: rgba(0, 0, 0, 0.24);
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
@@ -1337,7 +1266,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border-radius: 999px;
   background: rgba(48, 164, 108, 0.2);
   border: 1px solid rgba(85, 182, 133, 0.45);
@@ -1358,7 +1287,7 @@ svg {
 }
 
 .hf-space-slug {
-  color: rgba(255, 255, 255, 0.68);
+  color: rgba(255, 255, 255, 0.72);
   font-family: var(--mono);
   font-size: 0.66rem;
 }
@@ -1371,11 +1300,11 @@ svg {
 }
 
 .hf-mode-btn {
-  padding: 7px 13px;
+  padding: 8px 14px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.88);
   font-family: var(--mono);
   font-size: 0.62rem;
   letter-spacing: 0.03em;
@@ -1387,6 +1316,7 @@ svg {
 .hf-mode-btn:focus-visible {
   border-color: var(--orange);
   color: var(--white);
+  background: rgba(255, 107, 53, 0.22);
 }
 
 .hf-mode-btn[aria-pressed="true"] {
@@ -1416,21 +1346,30 @@ svg {
 
 .hf-embed-intro p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.74);
+  color: rgba(255, 255, 255, 0.76);
   font-size: 0.92rem;
   line-height: 1.65;
 }
 
+.hf-embed-intro code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #a9c9ff;
+  font-family: var(--mono);
+  font-size: 0.82em;
+}
+
 .hf-sample-box {
   padding: 14px 16px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--radius-sm);
 }
 
 .hf-sample-box small {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 9px;
   color: #ff9b76;
   font-family: var(--mono);
   font-size: 0.6rem;
@@ -1445,9 +1384,9 @@ svg {
 }
 
 .hf-sample-chip {
-  padding: 6px 10px;
+  padding: 7px 11px;
   border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   background: rgba(255, 255, 255, 0.08);
   color: #dce9ff;
   font-family: var(--mono);
@@ -1476,14 +1415,14 @@ svg {
   display: block;
   width: 100%;
   max-width: 100%;
-  height: 480px;
+  height: 490px;
   border: 0;
   background: #0b1628;
 }
 
 .hf-webcomp-container {
   padding: 16px;
-  min-height: 480px;
+  min-height: 490px;
   background: #0b1628;
 }
 
@@ -1498,18 +1437,42 @@ svg {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   font-family: var(--mono);
   font-size: 0.64rem;
-  color: rgba(255, 255, 255, 0.66);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .hf-embed-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 
-/* --------------------------------------------------------------------------
-   09. Peer-Reviewed Research & Publications Section
-   -------------------------------------------------------------------------- */
+.hf-embed-footer .research-btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.hf-embed-footer .research-btn-outline:hover,
+.hf-embed-footer .research-btn-outline:focus-visible {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+.hf-embed-footer .research-btn-primary {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+.hf-embed-footer .research-btn-primary:hover,
+.hf-embed-footer .research-btn-primary:focus-visible {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--navy);
+}
+
+/* Research Section */
 .research-layout {
   display: grid;
   grid-template-columns: minmax(270px, 0.72fr) minmax(0, 1.28fr);
@@ -1699,9 +1662,7 @@ svg {
   background: var(--paper-deep);
 }
 
-/* --------------------------------------------------------------------------
-   10. Certifications, Achievements & Education Section
-   -------------------------------------------------------------------------- */
+/* Certifications & Education */
 .credentials-section {
   background: rgba(255, 255, 255, 0.42);
   border-top: 1px solid var(--line);
@@ -1757,25 +1718,10 @@ svg {
   text-transform: uppercase;
 }
 
-.issuer-oracle {
-  color: #b91c1c;
-  background: #fee2e2;
-}
-
-.issuer-ibm {
-  color: #1d4ed8;
-  background: #dbeafe;
-}
-
-.issuer-research {
-  color: var(--orange-dark);
-  background: rgba(255, 107, 53, 0.14);
-}
-
-.issuer-edu {
-  color: var(--green);
-  background: var(--green-soft);
-}
+.issuer-oracle { color: #b91c1c; background: #fee2e2; }
+.issuer-ibm { color: #1d4ed8; background: #dbeafe; }
+.issuer-research { color: var(--orange-dark); background: rgba(255, 107, 53, 0.14); }
+.issuer-edu { color: var(--green); background: var(--green-soft); }
 
 .credential-year {
   color: var(--muted);
@@ -1829,25 +1775,15 @@ svg {
   background: var(--green);
 }
 
-/* --------------------------------------------------------------------------
-   11. Experience Timeline Section
-   -------------------------------------------------------------------------- */
+/* Experience Timeline */
 .experience-section {
   color: var(--white);
   background: var(--navy);
 }
 
-.experience-section .eyebrow {
-  color: #ff9b76;
-}
-
-.experience-section .section-header h2 {
-  color: var(--white);
-}
-
-.experience-section .section-header p {
-  color: rgba(255, 255, 255, 0.66);
-}
+.experience-section .eyebrow { color: #ff9b76; }
+.experience-section .section-header h2 { color: var(--white); }
+.experience-section .section-header p { color: rgba(255, 255, 255, 0.66); }
 
 .experience-layout {
   display: grid;
@@ -1963,9 +1899,7 @@ svg {
   background: var(--orange);
 }
 
-/* --------------------------------------------------------------------------
-   12. Capabilities & Interactive Recruiter Role-Fit Matcher
-   -------------------------------------------------------------------------- */
+/* Recruiter Role-Fit Matcher & Capabilities */
 .recruiter-matcher {
   margin-bottom: 44px;
   padding: 24px 28px;
@@ -2143,9 +2077,7 @@ svg {
   line-height: 1.45;
 }
 
-/* --------------------------------------------------------------------------
-   13. Contact Section, Copy-Email Toast & Footer
-   -------------------------------------------------------------------------- */
+/* Contact & Footer */
 .contact-section {
   position: relative;
   overflow: hidden;
@@ -2331,9 +2263,7 @@ svg {
   opacity: 1;
 }
 
-/* --------------------------------------------------------------------------
-   14. Case Study & Paper Abstract Modal (<dialog>)
-   -------------------------------------------------------------------------- */
+/* Modal */
 .case-study-dialog {
   width: min(900px, calc(100% - 30px));
   max-height: min(840px, calc(100vh - 30px));
@@ -2360,9 +2290,7 @@ svg {
   background: var(--navy);
 }
 
-.dialog-header .eyebrow {
-  color: #ff9b76;
-}
+.dialog-header .eyebrow { color: #ff9b76; }
 
 .dialog-header h2 {
   max-width: 660px;
@@ -2385,9 +2313,7 @@ svg {
   border-radius: 50%;
   font-size: 1.2rem;
   line-height: 1;
-  transition:
-    background 180ms ease,
-    transform 180ms ease;
+  transition: background 180ms ease, transform 180ms ease;
 }
 
 .dialog-close:hover,
@@ -2513,9 +2439,7 @@ svg {
 .has-js .reveal {
   opacity: 0;
   transform: translateY(20px);
-  transition:
-    opacity 650ms ease,
-    transform 650ms ease;
+  transition: opacity 650ms ease, transform 650ms ease;
 }
 
 .has-js .reveal.is-visible {
@@ -2524,28 +2448,16 @@ svg {
 }
 
 @keyframes float-card {
-  0%,
-  100% {
-    transform: rotate(-6deg) translateY(0);
-  }
-  50% {
-    transform: rotate(-4deg) translateY(-10px);
-  }
+  0%, 100% { transform: rotate(-6deg) translateY(0); }
+  50% { transform: rotate(-4deg) translateY(-10px); }
 }
 
 @keyframes float-orb {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-15px);
-  }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
 }
 
-/* --------------------------------------------------------------------------
-   15. Responsive Media Queries & Reduced Motion
-   -------------------------------------------------------------------------- */
+/* Responsive Media Queries */
 @media (max-width: 1120px) {
   .hero {
     grid-template-columns: minmax(0, 1fr) minmax(360px, 0.85fr);
@@ -2567,29 +2479,13 @@ svg {
     padding-left: 36px;
   }
 
-  .site-header {
-    min-height: 72px;
-  }
+  .site-header { min-height: 72px; }
+  .site-nav { display: none; }
+  .menu-toggle { display: block; }
 
-  .site-nav {
-    display: none;
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .menu-toggle.is-open span:first-child {
-    transform: translateY(6px) rotate(45deg);
-  }
-
-  .menu-toggle.is-open span:nth-child(2) {
-    opacity: 0;
-  }
-
-  .menu-toggle.is-open span:last-child {
-    transform: translateY(-6px) rotate(-45deg);
-  }
+  .menu-toggle.is-open span:first-child { transform: translateY(6px) rotate(45deg); }
+  .menu-toggle.is-open span:nth-child(2) { opacity: 0; }
+  .menu-toggle.is-open span:last-child { transform: translateY(-6px) rotate(-45deg); }
 
   .mobile-panel {
     position: absolute;
@@ -2634,30 +2530,13 @@ svg {
     margin-top: 16px;
   }
 
-  .proof-strip {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  .proof-strip { grid-template-columns: repeat(2, 1fr); }
+  .proof-item:nth-child(2) { border-right: 0; }
+  .proof-item:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
 
-  .proof-item:nth-child(2) {
-    border-right: 0;
-  }
-
-  .proof-item:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .section {
-    padding: 92px 0;
-  }
-
-  .section-header {
-    display: block;
-    margin-bottom: 34px;
-  }
-
-  .section-header p {
-    margin-top: 16px;
-  }
+  .section { padding: 92px 0; }
+  .section-header { display: block; margin-bottom: 34px; }
+  .section-header p { margin-top: 16px; }
 
   .research-layout,
   .experience-layout,
@@ -2670,66 +2549,25 @@ svg {
     gap: 36px;
   }
 
-  .research-intro {
-    position: static;
-  }
+  .research-intro { position: static; }
 }
 
-/* Fixed malformed @media (max-width: 620px) brace placement from original line 1170 */
 @media (max-width: 620px) {
   .site-shell {
     padding-right: 22px;
     padding-left: 22px;
   }
 
-  .mobile-panel {
-    right: 16px;
-    left: 16px;
-  }
-
-  .hero {
-    padding-top: 44px;
-    padding-bottom: 68px;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.8rem, 13vw, 4.4rem);
-  }
-
-  .hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .button {
-    width: 100%;
-  }
-
-  .hero-stage {
-    min-height: 400px;
-  }
-
-  .stage-window {
-    width: calc(100% - 8px);
-    transform: translate(-50%, -50%) rotate(1.5deg);
-  }
-
-  .stage-body {
-    min-height: 290px;
-    padding: 24px 18px 18px;
-  }
-
-  .code-line {
-    grid-template-columns: 20px 52px 1fr;
-    font-size: 0.58rem;
-  }
-
-  .signal-card {
-    right: 0;
-    bottom: 8px;
-    width: 165px;
-    padding: 13px;
-  }
+  .mobile-panel { right: 16px; left: 16px; }
+  .hero { padding-top: 44px; padding-bottom: 68px; }
+  .hero h1 { font-size: clamp(2.8rem, 13vw, 4.4rem); }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .button { width: 100%; }
+  .hero-stage { min-height: 400px; }
+  .stage-window { width: calc(100% - 8px); transform: translate(-50%, -50%) rotate(1.5deg); }
+  .stage-body { min-height: 290px; padding: 24px 18px 18px; }
+  .code-line { grid-template-columns: 20px 52px 1fr; font-size: 0.58rem; }
+  .signal-card { right: 0; bottom: 8px; width: 165px; padding: 13px; }
 
   .proof-strip,
   .project-grid,
@@ -2739,18 +2577,11 @@ svg {
     grid-template-columns: 1fr;
   }
 
-  .proof-item {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .proof-item:last-child {
-    border-bottom: 0;
-  }
-
-  .research-card {
-    grid-template-columns: 1fr;
-  }
+  .proof-item { border-right: 0; border-bottom: 1px solid var(--line); }
+  .proof-item:last-child { border-bottom: 0; }
+  .research-card { grid-template-columns: 1fr; }
+  .hf-embed-topbar,
+  .hf-embed-body { padding: 18px; }
 
   .site-footer {
     flex-direction: column;
@@ -2761,20 +2592,11 @@ svg {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
-  .has-js .reveal {
-    opacity: 1;
-    transform: none;
-  }
+  .has-js .reveal { opacity: 1; transform: none; }
 }

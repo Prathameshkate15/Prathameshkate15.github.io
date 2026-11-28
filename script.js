@@ -1,13 +1,5 @@
 /* ==========================================================================
-   PRATHAMESH KATE PORTFOLIO — SYSTEMATIC APPLICATION LOGIC (script.js)
-   Modules:
-   01. Progressive Enhancement & Data Store (Projects, Papers, Role-Fit)
-   02. Mobile Menu Controller
-   03. Scroll Progress Bar & Active Section Navigation Spy
-   04. Project Category Filter & Live Counter
-   05. Recruiter Role-Fit Matcher (Interactive Highlighting)
-   06. Unified Case Study & Research Paper Modal (<dialog>)
-   07. Clipboard Copy Utility & Non-Blocking Toast Banner
+   PRATHAMESH KATE PORTFOLIO — SYSTEMATIC APPLICATION LOGIC (script.js v3)
    ========================================================================== */
 
 (function () {
@@ -15,9 +7,6 @@
 
   document.body.classList.add("has-js");
 
-  /* ------------------------------------------------------------------------
-     01. Structured Portfolio Data Store
-     ------------------------------------------------------------------------ */
   const PROJECT_DETAILS = {
     attendance: {
       kicker: "Computer Vision / Deep Learning • Published in MJRET (2026)",
@@ -105,7 +94,7 @@
         },
         {
           title: "Engineering Decisions",
-          text: "Choosing DistilBERT retains 97% of BERT's language understanding while cutting parameter count by 40%, enabling fast CPU inference on Hugging Face Spaces with zero cold-start lag.",
+          text: "Choosing DistilBERT retains 97% of BERT's language understanding while cutting parameter count by 40%, enabling fast CPU inference on Hugging Face Spaces.",
         },
         {
           title: "Next Production Milestones",
@@ -273,9 +262,9 @@
   const ROLE_FIT_DATA = {
     all: {
       title: "Full-Spectrum AI & Data Science Undergraduate (Class of 2027)",
-      text: "Combines applied machine learning (Computer Vision & Hugging Face NLP), 179K+ record PostgreSQL engineering, 2 peer-reviewed research publications, and Oracle + IBM certifications.",
+      text: "Combines applied machine learning (Computer Vision & DistilBERT NLP on Hugging Face), 179K+ record PostgreSQL engineering, 2 peer-reviewed research publications, and Oracle + IBM certifications.",
       evidence: [
-        "✓ 3 End-to-End Systems (OpenCV, Hugging Face, PostgreSQL + Streamlit)",
+        "✓ 3 End-to-End Systems (OpenCV, DistilBERT HF Space, PostgreSQL + Streamlit)",
         "✓ 2 Published Journal Papers (MJRET 2026 Lead Author & IJACECT 2025)",
         "✓ Oracle Cloud AI Foundations (2025) & IBM Data Science Certified",
       ],
@@ -283,10 +272,10 @@
     },
     aiml: {
       title: "Strong Fit for AI / Machine Learning & Computer Vision Internships",
-      text: "Hands-on experience building 128D facial embedding pipelines in OpenCV, fine-tuning/inferencing Hugging Face Transformers, and publishing applied AI research.",
+      text: "Hands-on experience building 128D facial embedding pipelines in OpenCV, fine-tuning DistilBERT on Hugging Face Spaces, and publishing applied AI research.",
       evidence: [
         "✓ Built & deployed Smart Attendance System (128D biometric vectors + live demo)",
-        "✓ Engineered Hugging Face Transformer text classification workflow",
+        "✓ Fine-tuned & deployed Food or Not Food DistilBERT Classifier on HF Spaces",
         "✓ Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
       ],
       clusters: ["prog", "ml", "tools"],
@@ -313,9 +302,7 @@
     },
   };
 
-  /* ------------------------------------------------------------------------
-     02. Mobile Menu Controller
-     ------------------------------------------------------------------------ */
+  /* Mobile Menu */
   const mobileMenu = document.querySelector("#mobile-menu");
   const menuToggle = document.querySelector(".menu-toggle");
   const mobileLinks = document.querySelectorAll(".mobile-panel a");
@@ -325,10 +312,7 @@
     mobileMenu.hidden = !open;
     menuToggle.classList.toggle("is-open", open);
     menuToggle.setAttribute("aria-expanded", String(open));
-    menuToggle.setAttribute(
-      "aria-label",
-      open ? "Close navigation menu" : "Open navigation menu"
-    );
+    menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
   }
 
   if (menuToggle) {
@@ -349,23 +333,18 @@
     }
   });
 
-  /* ------------------------------------------------------------------------
-     03. Scroll Progress Bar & Active Section Navigation Spy
-     ------------------------------------------------------------------------ */
+  /* Scroll Progress & Active Nav Spy */
   const progressBar = document.querySelector(".scroll-progress");
   const navLinks = document.querySelectorAll('.site-nav > a[href^="#"]');
   const trackedSections = Array.from(navLinks)
     .map(function (link) {
-      const id = link.getAttribute("href");
-      return document.querySelector(id);
+      return document.querySelector(link.getAttribute("href"));
     })
     .filter(Boolean);
 
   function updateScrollUI() {
-    const scrollableHeight =
-      document.documentElement.scrollHeight - window.innerHeight;
-    const progress =
-      scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
+    const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
     if (progressBar) {
       progressBar.style.width = Math.min(100, Math.max(0, progress)) + "%";
     }
@@ -387,9 +366,7 @@
   window.addEventListener("resize", updateScrollUI);
   updateScrollUI();
 
-  /* ------------------------------------------------------------------------
-     04. Project Category Filter & Live Counter
-     ------------------------------------------------------------------------ */
+  /* Project Filter */
   const filterButtons = document.querySelectorAll(".filter-button");
   const projectCards = document.querySelectorAll(".project-card");
   const filterCount = document.querySelector("#filter-count");
@@ -411,15 +388,12 @@
       });
 
       if (filterCount) {
-        filterCount.textContent =
-          "Showing " + visibleCount + " of " + projectCards.length + " systems";
+        filterCount.textContent = "Showing " + visibleCount + " of " + projectCards.length + " systems";
       }
     });
   });
 
-  /* ------------------------------------------------------------------------
-     04b. Hugging Face Space Live Embed Mode Switcher (Iframe vs Web Component)
-     ------------------------------------------------------------------------ */
+  /* Hugging Face Space Embed Mode Switcher */
   const hfModeButtons = document.querySelectorAll("[data-hf-mode]");
   const hfIframePanel = document.querySelector("#hf-iframe-panel");
   const hfWebcompPanel = document.querySelector("#hf-webcomp-panel");
@@ -461,9 +435,7 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     05. Recruiter Role-Fit Matcher
-     ------------------------------------------------------------------------ */
+  /* Recruiter Role-Fit Matcher */
   const rolePills = document.querySelectorAll(".role-pill");
   const matcherTitle = document.querySelector("#matcher-role-title");
   const matcherText = document.querySelector("#matcher-role-text");
@@ -498,9 +470,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     06. Unified Case Study & Research Paper Modal (<dialog>)
-     ------------------------------------------------------------------------ */
+  /* Unified Modal (<dialog>) */
   const caseStudyDialog = document.querySelector("#case-study-dialog");
   const dialogKicker = document.querySelector("#dialog-kicker");
   const dialogTitle = document.querySelector("#dialog-title");
@@ -572,7 +542,6 @@
       dialogTags.appendChild(element);
     });
 
-    // Properly hide buttons when a URL is absent instead of redirecting to #contact
     if (item.source) {
       dialogSource.hidden = false;
       dialogSource.href = item.source;
@@ -645,9 +614,7 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     07. Clipboard Copy Utility & Non-Blocking Toast Banner
-     ------------------------------------------------------------------------ */
+  /* Clipboard & Toast */
   const toastBanner = document.querySelector("#toast-banner");
   let toastTimer = null;
 
@@ -701,9 +668,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     08. Scroll Reveal Observer
-     ------------------------------------------------------------------------ */
+  /* Scroll Reveal */
   const revealElements = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver(
