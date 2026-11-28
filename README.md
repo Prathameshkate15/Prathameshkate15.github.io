@@ -15,7 +15,10 @@ Live site: [https://prathameshportfolio.me](https://prathameshportfolio.me)
 ```
 
 ## Key Highlights
-- **3 Applied AI & Data Systems**: Smart Attendance System (Computer Vision + SQL), Advanced AI & NLP Pipeline (Hugging Face Transformers), and Analytics & Database Dashboard (179K+ PostgreSQL records + Streamlit).
+- **3 Applied AI & Data Systems**:
+  - **Smart Attendance System** (Computer Vision + SQL) — [Live Demo](https://ai-based-smart-attendance-system-two.vercel.app/)
+  - **Food or Not Food NLP Classifier** (Fine-tuned DistilBERT on Hugging Face Spaces, embedded via Iframe & `<gradio-app>` Web Component) — [Live HF Space](https://prathameshkate15-food-or-not-food-classifier.hf.space)
+  - **Analytics & Database Dashboard** (179K+ PostgreSQL records + Streamlit)
 - **2 Peer-Reviewed Publications**:
   1. *AI Based Smart Attendance System using Face Recognition* — MJRET, Vol. 13, No. 2S (2026), [DOI: 10.65521/mjret.v13i2S.4041](https://doi.org/10.65521/mjret.v13i2S.4041)
   2. *Securing Voices Against Corruption: A System for Anonymous Whistleblowing* — IJACECT, Vol. 14, No. 1 (2025), [DOI: 10.65521/ijacect.v14i1.595](https://doi.org/10.65521/ijacect.v14i1.595)

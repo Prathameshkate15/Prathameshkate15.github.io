@@ -1301,6 +1301,212 @@ svg {
   transform: rotate(45deg);
 }
 
+
+/* --------------------------------------------------------------------------
+   08b. Hugging Face Space Live Interactive Embed Showcase
+   -------------------------------------------------------------------------- */
+.hf-embed-showcase {
+  margin-top: 36px;
+  background: var(--navy);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.hf-embed-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 28px;
+  background: rgba(0, 0, 0, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hf-embed-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.hf-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(48, 164, 108, 0.2);
+  border: 1px solid rgba(85, 182, 133, 0.45);
+  color: #82d8b1;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.hf-live-pill::before {
+  width: 7px;
+  height: 7px;
+  content: "";
+  border-radius: 50%;
+  background: #55b685;
+  box-shadow: 0 0 0 4px rgba(85, 182, 133, 0.25);
+}
+
+.hf-space-slug {
+  color: rgba(255, 255, 255, 0.68);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+}
+
+.hf-embed-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hf-mode-btn {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.84);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: all 180ms ease;
+}
+
+.hf-mode-btn:hover,
+.hf-mode-btn:focus-visible {
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+.hf-mode-btn[aria-pressed="true"] {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+.hf-embed-body {
+  padding: 28px;
+}
+
+.hf-embed-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 22px;
+}
+
+.hf-embed-intro h3 {
+  margin: 0 0 8px;
+  color: var(--white);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  letter-spacing: -0.04em;
+}
+
+.hf-embed-intro p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.hf-sample-box {
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+}
+
+.hf-sample-box small {
+  display: block;
+  margin-bottom: 8px;
+  color: #ff9b76;
+  font-family: var(--mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hf-sample-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hf-sample-chip {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #dce9ff;
+  font-family: var(--mono);
+  font-size: 0.61rem;
+  text-align: left;
+  transition: all 180ms ease;
+}
+
+.hf-sample-chip:hover,
+.hf-sample-chip:focus-visible {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+}
+
+.hf-frame-container {
+  position: relative;
+  width: 100%;
+  background: #0b1628;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.hf-iframe-el {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 480px;
+  border: 0;
+  background: #0b1628;
+}
+
+.hf-webcomp-container {
+  padding: 16px;
+  min-height: 480px;
+  background: #0b1628;
+}
+
+.hf-embed-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.hf-embed-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 /* --------------------------------------------------------------------------
    09. Peer-Reviewed Research & Publications Section
    -------------------------------------------------------------------------- */
@@ -2458,6 +2664,7 @@ svg {
   .about-grid,
   .credentials-grid,
   .matcher-output,
+  .hf-embed-intro,
   .contact-content {
     grid-template-columns: 1fr;
     gap: 36px;

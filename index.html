@@ -377,8 +377,8 @@
         <article class="project-card reveal" data-tags="ai nlp data-science">
           <div class="project-art project-art-orange">
             <div class="project-number">
-              <span class="project-index">02 / Featured System</span>
-              <span class="project-art-label">Transformers</span>
+              <span class="project-index">02 / Live HF Space</span>
+              <span class="project-art-label">DistilBERT + Gradio</span>
             </div>
 
             <div class="project-art-graphic" aria-hidden="true">
@@ -402,27 +402,29 @@
               <div class="text-flow-node"></div>
             </div>
 
-            <h3>Advanced AI &amp; NLP Pipeline</h3>
+            <h3>Food or Not Food NLP Classifier</h3>
           </div>
 
           <div class="project-card-body">
             <p>
-              Scalable text classification pipeline utilizing pre-trained Hugging Face
-              transformer models to systematically categorize large datasets of
-              unstructured text.
+              Fine-tuned DistilBERT text classification pipeline deployed on Hugging
+              Face Spaces that determines whether natural-language sentences or
+              captions are about food—even across tricky idioms.
             </p>
 
             <div class="tag-list" aria-label="Project technologies">
-              <span class="tag">NLP</span>
-              <span class="tag">Hugging Face</span>
-              <span class="tag">Transformers</span>
-              <span class="tag">Python</span>
+              <span class="tag">DistilBERT</span>
+              <span class="tag">Hugging Face Spaces</span>
+              <span class="tag">Gradio</span>
+              <span class="tag">Python NLP</span>
             </div>
 
-            <div class="project-metric">Optimized transformer inference throughput</div>
+            <div class="project-metric">Live Gradio inference • Fine-tuned DistilBERT</div>
 
             <div class="project-quick-links">
-              <a href="https://github.com/Prathameshkate15" target="_blank" rel="noreferrer">GitHub Profile ↗</a>
+              <a href="#hf-live-space">Try Embedded App ↓</a>
+              <a href="https://prathameshkate15-food-or-not-food-classifier.hf.space" target="_blank" rel="noreferrer">Direct HF Space ↗</a>
+              <a href="https://huggingface.co/spaces/prathameshkate15/Food_0r_Not_Food_Classifier" target="_blank" rel="noreferrer">HF Repo ↗</a>
             </div>
 
             <div class="project-footer">
@@ -431,7 +433,7 @@
                 class="project-open"
                 type="button"
                 data-project="nlp"
-                aria-label="Open Advanced AI and NLP Pipeline case study"
+                aria-label="Open Food or Not Food NLP Classifier case study"
               >
                 Architecture
                 <span aria-hidden="true">+</span>
@@ -504,6 +506,129 @@
             </div>
           </div>
         </article>
+      </div>
+
+      <!-- Live Interactive Hugging Face Space Embed Showcase -->
+      <div class="hf-embed-showcase reveal" id="hf-live-space" aria-label="Interactive Hugging Face Space Classifier">
+        <div class="hf-embed-topbar">
+          <div class="hf-embed-title-group">
+            <span class="hf-live-pill">Live Hugging Face Space</span>
+            <span class="hf-space-slug">prathameshkate15 / Food_0r_Not_Food_Classifier • Gradio 6.30.0</span>
+          </div>
+
+          <div class="hf-embed-controls" role="group" aria-label="Embed display mode">
+            <button
+              class="hf-mode-btn"
+              type="button"
+              data-hf-mode="iframe"
+              aria-pressed="true"
+            >
+              Iframe Embed
+            </button>
+            <button
+              class="hf-mode-btn"
+              type="button"
+              data-hf-mode="webcomponent"
+              aria-pressed="false"
+            >
+              Gradio Web Component
+            </button>
+            <button
+              class="hf-mode-btn"
+              type="button"
+              id="hf-reload-btn"
+              title="Reload live Hugging Face Space"
+            >
+              Reload App ↻
+            </button>
+          </div>
+        </div>
+
+        <div class="hf-embed-body">
+          <div class="hf-embed-intro">
+            <div>
+              <h3>🍊🚫🍗 Food or Not Food Classifier — Try It Live</h3>
+              <p>
+                Fine-tuned from <strong>DistilBERT</strong> on a dataset of LLM-generated
+                <code>food</code> / <code>not_food</code> image captions. Test the model
+                directly inside this page using either the responsive Iframe or native
+                <code>&lt;gradio-app&gt;</code> Web Component.
+              </p>
+            </div>
+
+            <div class="hf-sample-box">
+              <small>Click a sample prompt to copy &amp; test in the box below:</small>
+              <div class="hf-sample-chips">
+                <button
+                  class="hf-sample-chip"
+                  type="button"
+                  data-copy-text="I whipped up a fresh batch of code, but it to seem to have a syntax error"
+                  data-copy-label="Copied tricky idiom prompt! Paste it into the classifier."
+                >
+                  "I whipped up a fresh batch of code..." (Idiom → not_food)
+                </button>
+                <button
+                  class="hf-sample-chip"
+                  type="button"
+                  data-copy-text="A plate of pancake and strawberry icing"
+                  data-copy-label="Copied food prompt! Paste it into the classifier."
+                >
+                  "A plate of pancake and strawberry icing" (→ food)
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 1: Responsive Iframe Embed (Default) -->
+          <div class="hf-frame-container" id="hf-iframe-panel">
+            <iframe
+              id="hf-space-iframe"
+              class="hf-iframe-el"
+              src="https://prathameshkate15-food-or-not-food-classifier.hf.space"
+              title="Food or Not Food Classifier — Hugging Face Space by Prathamesh Kate"
+              width="850"
+              height="450"
+              loading="lazy"
+              allow="accelerometer; ambient-light-sensor; autoplay; battery; camera; clipboard-write; document-domain; encrypted-media; fullscreen; geolocation; gyroscope; layout-animations; legacy-image-formats; magnetometer; microphone; midi; oversized-images; payment; picture-in-picture; publickey-credentials-get; sync-xhr; usb; vr ; wake-lock; xr-spatial-tracking"
+              sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-downloads"
+            ></iframe>
+          </div>
+
+          <!-- Mode 2: Gradio Web Component (<gradio-app>) -->
+          <div class="hf-frame-container hf-webcomp-container" id="hf-webcomp-panel" hidden>
+            <gradio-app src="https://prathameshkate15-food-or-not-food-classifier.hf.space"></gradio-app>
+          </div>
+
+          <div class="hf-embed-footer">
+            <span>Direct URL: https://prathameshkate15-food-or-not-food-classifier.hf.space</span>
+            <div class="hf-embed-links">
+              <button
+                class="research-btn research-btn-outline"
+                type="button"
+                data-copy-text='<iframe src="https://prathameshkate15-food-or-not-food-classifier.hf.space" frameborder="0" width="850" height="450"></iframe>'
+                data-copy-label="Copied Iframe embed code!"
+              >
+                Copy Iframe Code
+              </button>
+              <button
+                class="research-btn research-btn-outline"
+                type="button"
+                data-copy-text='<script type="module" src="https://gradio.s3-us-west-2.amazonaws.com/6.30.0/gradio.js"></script><gradio-app src="https://prathameshkate15-food-or-not-food-classifier.hf.space"></gradio-app>'
+                data-copy-label="Copied Gradio Web Component code!"
+              >
+                Copy Web Component
+              </button>
+              <a
+                class="research-btn research-btn-primary"
+                href="https://prathameshkate15-food-or-not-food-classifier.hf.space"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Open Full Screen Space ↗
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

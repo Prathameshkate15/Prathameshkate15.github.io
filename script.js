@@ -72,54 +72,56 @@
     },
 
     nlp: {
-      kicker: "Natural Language Processing / Hugging Face Transformers",
-      title: "Advanced AI & NLP Pipeline",
+      kicker: "Natural Language Processing / Fine-Tuned DistilBERT • Hugging Face Spaces",
+      title: "Food or Not Food NLP Classifier (Hugging Face Pipeline)",
       summary:
-        "A modular Python text classification pipeline leveraging pre-trained Hugging Face transformer architectures to categorize large datasets of unstructured text with optimized inference throughput.",
+        "An end-to-end Natural Language Processing text classifier fine-tuned from DistilBERT on LLM-generated food/not_food image captions and deployed interactively with Gradio on Hugging Face Spaces.",
       blocks: [
         {
           title: "Problem",
-          text: "Unstructured text streams are slow and inconsistent to triage manually, requiring an automated pipeline that preserves semantic context across noisy inputs.",
+          text: "Keyword-based filters fail when classifying unstructured sentences that use figurative food idioms (e.g., 'whipped up a fresh batch of code'). Context-aware transformer embeddings are needed to separate literal food descriptions from non-food text.",
         },
         {
           title: "Objective",
-          text: "Design a reproducible Python workflow separating text normalization, transformer tokenization, batched inference, and structured label export.",
+          text: "Fine-tune a lightweight DistilBERT transformer model on food/not_food text captions and deploy an interactive, embeddable Gradio web application on Hugging Face Spaces.",
         },
         {
           title: "My Role & Contributions",
           list: [
-            "Engineered end-to-end text normalization and tokenization scripts in Python.",
-            "Integrated pre-trained Hugging Face Transformer models for multi-class categorization.",
-            "Optimized inference batching and memory usage for large unstructured datasets.",
-            "Documented reproducible model configuration and evaluation workflows on GitHub.",
+            "Fine-tuned DistilBERT on a curated dataset of LLM-generated food and not_food image captions.",
+            "Engineered the Python tokenization, inference, and probability calibration pipeline.",
+            "Deployed the live interactive Gradio 6.30 web application on Hugging Face Spaces.",
+            "Integrated both responsive Iframe and <gradio-app> Web Component embedding for live testing.",
           ],
         },
         {
           title: "Pipeline Stages",
           list: [
-            "Raw unstructured text ingestion",
-            "Text cleaning, normalization & subword tokenization",
-            "Pre-trained Hugging Face Transformer inference",
-            "Confidence scoring & structured category export",
+            "Sentence ingestion via Gradio Textbox or API",
+            "DistilBERT subword tokenization & attention encoding",
+            "Fine-tuned sequence classification head (food vs. not_food)",
+            "Real-time class probability distribution output",
           ],
         },
         {
           title: "Engineering Decisions",
-          text: "Structuring preprocessing, model loading, and inference into independent modules lets you swap transformer backbones (e.g., DistilBERT, RoBERTa) without rewriting downstream logic.",
+          text: "Choosing DistilBERT retains 97% of BERT's language understanding while cutting parameter count by 40%, enabling fast CPU inference on Hugging Face Spaces with zero cold-start lag.",
         },
         {
           title: "Next Production Milestones",
-          text: "Exposing the pipeline via a FastAPI endpoint with ONNX Runtime quantization, calibration metrics, and drift monitoring.",
+          text: "Expanding to multi-label cuisine and allergen extraction, ONNX quantization, and batch CSV classification.",
         },
       ],
       metrics: [
-        ["NLP", "Transformer text classification"],
-        ["Batched", "Optimized Python inference"],
-        ["Modular", "Swappable Hugging Face backbone"],
+        ["DistilBERT", "Fine-tuned transformer model"],
+        ["Gradio 6.30", "Live Hugging Face Space UI"],
+        ["100% Live", "Embedded Iframe & Web Component"],
       ],
-      tags: ["NLP", "Hugging Face", "Transformers", "Python", "Machine Learning"],
-      source: "https://github.com/Prathameshkate15",
-      demo: "",
+      tags: ["NLP", "DistilBERT", "Hugging Face Spaces", "Gradio", "Python", "Transformers"],
+      source: "https://huggingface.co/spaces/prathameshkate15/Food_0r_Not_Food_Classifier",
+      demo: "https://prathameshkate15-food-or-not-food-classifier.hf.space",
+      sourceLabel: "View Hugging Face Space Repo ->",
+      demoLabel: "Open Live Classifier (hf.space) ->",
       paper: "",
     },
 
@@ -414,6 +416,50 @@
       }
     });
   });
+
+  /* ------------------------------------------------------------------------
+     04b. Hugging Face Space Live Embed Mode Switcher (Iframe vs Web Component)
+     ------------------------------------------------------------------------ */
+  const hfModeButtons = document.querySelectorAll("[data-hf-mode]");
+  const hfIframePanel = document.querySelector("#hf-iframe-panel");
+  const hfWebcompPanel = document.querySelector("#hf-webcomp-panel");
+  const hfIframeEl = document.querySelector("#hf-space-iframe");
+  const hfReloadBtn = document.querySelector("#hf-reload-btn");
+  let gradioScriptLoaded = false;
+
+  function loadGradioWebComponentScript() {
+    if (gradioScriptLoaded) return;
+    gradioScriptLoaded = true;
+    const script = document.createElement("script");
+    script.type = "module";
+    script.src = "https://gradio.s3-us-west-2.amazonaws.com/6.30.0/gradio.js";
+    document.head.appendChild(script);
+  }
+
+  hfModeButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const mode = btn.getAttribute("data-hf-mode");
+      hfModeButtons.forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
+
+      if (mode === "webcomponent") {
+        loadGradioWebComponentScript();
+        if (hfIframePanel) hfIframePanel.hidden = true;
+        if (hfWebcompPanel) hfWebcompPanel.hidden = false;
+      } else {
+        if (hfIframePanel) hfIframePanel.hidden = false;
+        if (hfWebcompPanel) hfWebcompPanel.hidden = true;
+      }
+    });
+  });
+
+  if (hfReloadBtn && hfIframeEl) {
+    hfReloadBtn.addEventListener("click", function () {
+      hfIframeEl.src = hfIframeEl.src;
+      showToast("Reloading live Hugging Face Space...");
+    });
+  }
 
   /* ------------------------------------------------------------------------
      05. Recruiter Role-Fit Matcher
